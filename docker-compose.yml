@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    network_mode: host
+    command: python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  worker:
+    build: .
+    network_mode: host
+    command: python -m src.bot.worker_chatgpt
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

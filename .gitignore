@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+
+# ---- Virtual environments ----
+venv/
+env/
+ENV/
+
+# ---- PyCharm ----
+.idea/
+*.iml
+
+# ---- SQLite database ----
+data/
+*.db
+*.sqlite3
+
+# ---- Logs ----
+*.log
+logs/
+*.out
+
+# ---- Docker ----
+*.pid
+tmp/
+.cache/
+
+# ---- Env files ----
+.env
+.env.*
+
+# ---- System files ----
+.DS_Store
+Thumbs.db
+
+# ---- Generated files ----
+README.md~
